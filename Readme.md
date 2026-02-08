@@ -32,11 +32,10 @@ The app records voice input, processes emotional features, and visualizes sentim
 
 ## 📸 Screenshots
 
-### Light Mode
-<img src="screenshots/home_light.png" width="300"/>
-
-### Dark Mode
-<img src="screenshots/home_dark.png" width="300"/>
+<p align="center">
+  <img src="screenshots/home_light.png" width="280" />
+  <img src="screenshots/home_dark.png" width="280" />
+</p>
 
 
 > 📌 Screenshots are located in the `screenshots/` directory.
